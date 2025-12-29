@@ -54,9 +54,3 @@ I am a **2025 Engineering Graduate (ICE)** from **NSUT, Delhi**, bridging the ga
 | **🎬 Movie Booking System** | **Python, SQL** | A backend system for managing theater bookings and ticket inventory. |
 
 ---
-
-### 📈 **GitHub Stats**
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Manya2811&show_icons=true&theme=radical&hide_border=true" alt="Manya's Stats" />
-</p>
