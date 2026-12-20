@@ -6,9 +6,8 @@
 
 *I turn messy data into answers a business can act on: what's broken, why, and what to fix first.*
 
-<!-- TODO: replace YOUR-LINKEDIN-URL with your new LinkedIn custom URL -->
-<a href="https://www.linkedin.com/in/manyaghai"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
-<a href="mailto:manyaghai28@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="https://www.linkedin.com/in/manyaghai"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&labelColor=004182" alt="LinkedIn"></a>
+<a href="mailto:manyaghai28@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=A8322A" alt="Email"></a>
 
 </div>
 
@@ -74,16 +73,17 @@
 #### 🚧 In progress
 
 🏥 **Employer Health-Plan Cost Review** · *SQL · Power BI*
+
 Cost and utilization analysis of an employer health plan: PMPM trends, cost drivers and high-cost members.
 
 ---
 
 ### 🧭 How I approach analysis
 
-> **Question first, then data.** Every project starts from a business question, not a chart.
-> **Check before trusting.** Data-quality checks and clear definitions come before any finding.
-> **Every chart title is a finding.** If a visual doesn't say something, it doesn't go in.
-> **End with a recommendation.** Analysis is only useful if someone can act on it.
+- ❓ **Question first, then data.** Every project starts from a business question, not a chart.
+- 🔎 **Check before trusting.** Data-quality checks and clear definitions come before any finding.
+- 🏷️ **Every chart title is a finding.** If a visual doesn't say something, it doesn't go in.
+- ✅ **End with a recommendation.** Analysis is only useful if someone can act on it.
 
 ---
 
