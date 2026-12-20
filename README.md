@@ -7,7 +7,7 @@
 *I turn messy data into answers a business can act on: what's broken, why, and what to fix first.*
 
 <!-- TODO: replace YOUR-LINKEDIN-URL with your new LinkedIn custom URL -->
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-URL"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+<a href="https://www.linkedin.com/in/manyaghai"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
 <a href="mailto:manyaghai28@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 
 </div>
@@ -71,12 +71,10 @@
 </tr>
 </table>
 
-| Project | What it does | Stack |
-|---|---|---|
-| 🏥 **Employer Health-Plan Cost Review** 🚧 *in progress* | Cost and utilization analysis of an employer health plan: PMPM trends, cost drivers, high-cost members | SQL · Power BI |
-| 🎵 **[Music Trends Visualizer](https://github.com/Manya2811/REPO-NAME)** | Enriched Spotify 2023 chart data through the Spotify API, then built an interactive dashboard with Deneb heatmaps | Python · Power BI |
-| 🌦️ **[OpenWeather ETL Pipeline](https://github.com/Manya2811/REPO-NAME)** | Automated pipeline: pulls weather data from an API, transforms it with pandas, loads it to S3, orchestrated with Airflow on EC2 | Python · Airflow · AWS |
-| 🏠 **[Real Estate Data Pipeline](https://github.com/Manya2811/REPO-NAME)** | Address geocoding and translation pipeline for property data | Python · geopy · dask |
+#### 🚧 In progress
+
+🏥 **Employer Health-Plan Cost Review** · *SQL · Power BI*
+Cost and utilization analysis of an employer health plan: PMPM trends, cost drivers and high-cost members.
 
 ---
 
